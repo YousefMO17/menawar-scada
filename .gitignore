@@ -1,0 +1,12 @@
+.env
+firebase_key.json
+*.pem
+*.key
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+network_monitor.log
+network_monitor.log.*
+LOCAL_DATABASE_LOG.csv.schema_backup_*
+.DS_Store
+__MACOSX/
